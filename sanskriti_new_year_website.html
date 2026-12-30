@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe8f0">
+<title>A Little World for Sanskriti ♡</title>
+<style>
+:root{--pink:#f7a9c4;--rose:#c94f7c;--ink:#593747;--cream:#fff8fb;--soft:#ffe8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+button,a{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff 0 7%,transparent 30%),linear-gradient(145deg,#ffe8f0,#fbd2e0 55%,#fff3f7)}
+.hero-inner{position:relative;z-index:2;max-width:720px}
+.eyebrow{font:600 .76rem/1.4 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a44d70}
+h1{font-size:clamp(3rem,12vw,6.7rem);font-weight:400;line-height:.95;margin:18px 0;color:#a9436c}
+.subtitle{font-size:clamp(1.05rem,3.5vw,1.35rem);line-height:1.65;max-width:560px;margin:20px auto}
+.primary{border:0;border-radius:999px;padding:14px 24px;background:#bd527b;color:white;box-shadow:0 10px 24px #b94c762e;cursor:pointer;transition:.2s}
+.primary:hover{transform:translateY(-2px);background:#a9436c}
+.tiny{font: .83rem system-ui,sans-serif;color:#96677b;margin-top:14px}
+.float{position:absolute;opacity:.65;animation:drift 8s ease-in-out infinite;user-select:none}
+.f1{top:12%;left:9%;font-size:2rem}.f2{top:22%;right:10%;font-size:2.5rem;animation-delay:-3s}.f3{bottom:17%;left:14%;font-size:1.7rem;animation-delay:-5s}.f4{bottom:12%;right:13%;font-size:2rem;animation-delay:-2s}
+@keyframes drift{50%{transform:translateY(-20px) rotate(12deg)}}
+@keyframes rise{from{transform:translateY(0) scale(.7);opacity:0}15%{opacity:.8}to{transform:translateY(-105vh) scale(1.25);opacity:0}}
+section{padding:76px 20px}
+.wrap{max-width:940px;margin:auto}
+.section-tag{text-align:center;font:600 .72rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bd6688}
+h2{text-align:center;font-size:clamp(2rem,7vw,3.2rem);font-weight:400;color:#a9436c;margin:12px 0 16px}
+.intro{text-align:center;max-width:620px;margin:0 auto 34px;line-height:1.8;font-size:1.08rem}
+.note{background:#fff;border:1px solid #f7d4e0;border-radius:24px;padding:clamp(24px,6vw,48px);box-shadow:0 16px 50px #a9436c0c;line-height:1.9;font-size:1.08rem}
+.note .sign{font-size:1.5rem;color:#bd527b;margin-top:20px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo{min-height:210px;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(145deg,#f8cada,#fff0f5);display:grid;place-items:center;text-align:center;padding:12px;border:1px solid #f4ccda}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{position:relative;z-index:1;font: .85rem system-ui,sans-serif;color:#92536d;background:#fff9;padding:8px 12px;border-radius:12px}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.reason{background:#fff;border:1px solid #f7d4e0;border-radius:18px;padding:22px;text-align:center;line-height:1.6}
+.reason b{display:block;color:#b34f78;font-size:1.5rem;margin-bottom:7px}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.unit{background:#fff;border:1px solid #f3cada;border-radius:16px;min-width:78px;padding:16px 12px;text-align:center}
+.unit strong{display:block;font-size:2rem;color:#b34f78;font-weight:400}
+.unit small{font: .7rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#96677b}
+.surprise{background:linear-gradient(145deg,#ffe8f0,#fff7fa)}
+.hidden-message{display:none;margin:22px auto 0;max-width:600px;text-align:center;background:#fff;border-radius:20px;padding:28px;line-height:1.8;border:1px solid #f3cada}
+.hidden-message.show{display:block;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:35px 20px;background:#fbe0e9;color:#92536d;line-height:1.8}
+.heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:rise linear forwards;color:#d65e8b}
+.music-row{text-align:center;margin-top:18px;font: .85rem system-ui,sans-serif;color:#96677b}
+.music-row input{max-width:100%;margin-top:10px}
+@media(max-width:650px){.gallery{grid-template-columns:1fr 1fr}.photo{min-height:155px}.reasons{grid-template-columns:1fr}.hero{min-height:92svh}section{padding:58px 17px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">✧</span><span class="float f4">♡</span>
+  <div class="hero-inner">
+    <div class="eyebrow">A tiny place on the internet, made with love</div>
+    <h1>For Sanskriti</h1>
+    <p class="subtitle">If the whole world had a thousand beautiful places, I’d still want to make a little one just for you. 🌷</p>
+    <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
+    <div class="tiny">A little world that has your name written all over it</div>
+  </div>
+</header>
+
+<section id="letter">
+ <div class="wrap">
+  <div class="section-tag">A note from my heart</div>
+  <h2>Dear Sanskriti…</h2>
+  <p class="intro">Some things are too special to fit inside an ordinary “Happy New Year” message.</p>
+  <article class="note">
+   <p>Hey Sanskriti,</p>
+   <p>I made this little corner of the internet just for you. It may be made of pixels and words, but every part of it carries one simple thought: you are someone worth celebrating.</p>
+   <p>As a new year begins, I hope it brings you peaceful mornings, unexpected reasons to laugh, dreams that come closer, and people who remind you how loved and appreciated you are.</p>
+   <p>I can’t predict every page of the year ahead, but I hope we fill some of them with silly conversations, little adventures, unforgettable memories, and plenty of reasons to smile.</p>
+   <p>Thank you for being part of my story. Here’s to a new chapter, one lovely moment at a time.</p>
+   <p class="sign">Happy New Year, Sanskriti. ♡<br>— Someone who made this little world for you</p>
+  </article>
+ </div>
+</section>
+
+<section style="background:#fff1f6">
+ <div class="wrap">
+  <div class="section-tag">Little snapshots</div>
+  <h2>Our memory corner</h2>
+  <p class="intro">Replace these soft placeholders with your favourite photos together. Each picture can hold a whole story.</p>
+  <div class="gallery">
+   <div class="photo"><span>Add your photo 1</span></div>
+   <div class="photo"><span>Add your photo 2</span></div>
+   <div class="photo"><span>Add your photo 3</span></div>
+   <div class="photo"><span>Add your photo 4</span></div>
+   <div class="photo"><span>Add your photo 5</span></div>
+   <div class="photo"><span>Add your photo 6</span></div>
+  </div>
+  <p class="tiny" style="text-align:center;margin-top:18px">Tip: see the instructions in the README text below the page file to add photos.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-tag">A few little reminders</div>
+  <h2>Things I hope you never forget</h2>
+  <div class="reasons">
+   <div class="reason"><b>♡</b>You deserve kindness, especially on the ordinary days.</div>
+   <div class="reason"><b>✿</b>Your dreams deserve space to grow.</div>
+   <div class="reason"><b>✧</b>Your laughter makes moments brighter.</div>
+   <div class="reason"><b>∞</b>You never have to be anything other than yourself.</div>
+  </div>
+ </div>
+</section>
+
+<section class="surprise">
+ <div class="wrap">
+  <div class="section-tag">A little New Year magic</div>
+  <h2>Here's to 2027</h2>
+  <p class="intro">A fresh chapter, 12 new months, and so many little moments waiting to become memories.</p>
+  <div class="countdown" id="countdown" aria-live="polite">
+   <div class="unit"><strong id="days">—</strong><small>Days</small></div>
+   <div class="unit"><strong id="hours">—</strong><small>Hours</small></div>
+   <div class="unit"><strong id="mins">—</strong><small>Minutes</small></div>
+   <div class="unit"><strong id="secs">—</strong><small>Seconds</small></div>
+  </div>
+  <p id="count-label" class="tiny" style="text-align:center">Counting down to a brand-new year ✨</p>
+  <div style="text-align:center;margin-top:30px">
+   <button class="primary" id="reveal">Tap for one last surprise ♡</button>
+   <div class="hidden-message" id="hidden">
+    <div style="font-size:2rem;color:#c94f7c">✿ ♡ ✧</div>
+    <h2 style="font-size:2rem">One wish for you</h2>
+    May this year be gentle with your heart, generous with its joy, and full of moments that make you proud of the person you’re becoming. Happy New Year, Sanskriti! 💗
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div style="font-size:1.8rem">♡ ✿ ♡</div>
+ Made for Sanskriti, with care.<br>
+ <span style="font-size:.85rem">A new year. A new chapter. A little world just for you.</span>
+</footer>
+<script>
+const target = new Date('2027-01-01T00:00:00');
+function tick(){
+ const diff=target-new Date();
+ if(diff<=0){document.getElementById('countdown').innerHTML='<h2 style="font-size:2rem">Happy New Year 2027! ♡</h2>';document.getElementById('count-label').textContent='A beautiful new chapter begins now.';return;}
+ const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];
+ ['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));
+}
+tick();setInterval(tick,1000);
+document.getElementById('reveal').addEventListener('click',()=>{document.getElementById('hidden').classList.toggle('show');document.getElementById('reveal').textContent='A little reminder, whenever you need it ♡';});
+function makeHeart(){
+ const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✿'][Math.floor(Math.random()*3)];
+ h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*20)+'px';h.style.animationDuration=(7+Math.random()*5)+'s';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),12500);
+}
+setInterval(makeHeart,1800);
+</script>
+</body>
+</html>
